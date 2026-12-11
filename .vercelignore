@@ -24,3 +24,14 @@ keywords.csv
 # Vercel URL baseline and the pre-cutover DNS dump), never served.
 URL-BASELINE-PRE-MIGRATION.json
 DNS-PRE-CUTOVER.txt
+
+# Secrets, 2026-12-11. .gsc-oauth-write.json (since 2026-11-22) was NOT excluded
+# here; the same gap on topchallenger.ae served its write token publicly. Patterns,
+# not names, so the next credential file is caught without editing this list.
+.gsc-oauth*.json
+*.env
+.env*
+*token*
+*credential*
+*secret*
+client_secret*.json
